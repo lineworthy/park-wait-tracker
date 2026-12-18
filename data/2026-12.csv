@@ -1,0 +1,277 @@
+collected_utc,park_id,park,land,ride_id,ride,is_open,wait_minutes,last_updated_utc
+2026-12-14T04:05:24Z,5,EPCOT,World Celebration,2495,Disney and Pixar Short Film Festival,False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,5,EPCOT,World Celebration,155,Journey Into Imagination With Figment,False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,5,EPCOT,World Celebration,13627,Meet Beloved Disney Pals at Mickey & Friends,False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,5,EPCOT,World Celebration,159,Spaceship Earth,False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,5,EPCOT,World Discovery,10093,Guardians of the Galaxy: Cosmic Rewind,False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,5,EPCOT,World Discovery,158,Mission: SPACE,False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,5,EPCOT,World Discovery,160,Test Track,False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,5,EPCOT,World Discovery,10900,Test Track Presented by Chevrolet Single Rider,False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,5,EPCOT,World Nature,7323,Awesome Planet,False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,5,EPCOT,World Nature,12387,"Journey of Water, Inspired by Moana",False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,5,EPCOT,World Nature,13782,SeaBase Aquarium,False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,5,EPCOT,World Nature,16467,Soarin' Across America,False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,5,EPCOT,World Nature,153,The Seas with Nemo & Friends,False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,5,EPCOT,World Nature,152,Turtle Talk With Crush,False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,5,EPCOT,World Showcase,829,Canada Far and Wide in Circle-Vision 360,False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,5,EPCOT,World Showcase,2679,Frozen Ever After,False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,5,EPCOT,World Showcase,466,Gran Fiesta Tour Starring The Three Caballeros,False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,5,EPCOT,World Showcase,6701,Meet Anna and Elsa at Royal Sommerhus,False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,5,EPCOT,World Showcase,8956,Remy's Ratatouille Adventure,False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,5,EPCOT,World Showcase,10915,Remy's Ratatouille Adventure Single Rider,False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,5,EPCOT,,17914,Living with the Land – Glimmering Greenhouses,False,0,2026-12-14T04:00:16.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Adventureland,1184,A Pirate's Adventure ~ Treasures of the Seven Seas,False,0,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Adventureland,137,Pirates of the Caribbean,True,5,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Adventureland,355,Swiss Family Treehouse,True,5,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Adventureland,141,The Magic Carpets of Aladdin,True,5,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Adventureland,334,Walt Disney's Enchanted Tiki Room,False,0,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Fantasyland,133,"""it's a small world""",True,5,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Fantasyland,13764,Casey Jr. Splash 'N' Soak Station,False,0,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Fantasyland,13763,Cinderella Castle,False,0,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Fantasyland,132,Dumbo the Flying Elephant,True,5,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Fantasyland,128,Enchanted Tales with Belle,False,0,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Fantasyland,135,Mad Tea Party,True,5,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Fantasyland,147,Meet Ariel at Her Grotto,False,0,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Fantasyland,6699,Meet Cinderella and Princess Tiana at Princess Fairytale Hall,False,0,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Fantasyland,144,Meet Daring Disney Pals as Circus Stars at Pete's Silly Sideshow,False,0,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Fantasyland,145,Meet Dashing Disney Pals as Circus Stars at Pete's Silly Sideshow,False,0,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Fantasyland,6700,Meet Visiting Princesses at Princess Fairytale Hall,False,0,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Fantasyland,171,Mickey's PhilharMagic,False,0,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Fantasyland,136,Peter Pan's Flight,True,20,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Fantasyland,161,Prince Charming Regal Carrousel,True,5,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Fantasyland,129,Seven Dwarfs Mine Train,True,25,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Fantasyland,126,The Barnstormer,True,5,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Fantasyland,142,The Many Adventures of Winnie the Pooh,True,10,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Fantasyland,127,Under the Sea - Journey of The Little Mermaid,True,5,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Fantasyland,1181,Walt Disney World Railroad - Fantasyland,False,0,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Frontierland,130,Big Thunder Mountain Railroad,True,5,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Frontierland,1214,Country Bear Musical Jamboree,False,0,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Frontierland,13630,Tiana's Bayou Adventure,True,5,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Frontierland,1179,Walt Disney World Railroad - Frontierland,False,0,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Liberty Square,140,Haunted Mansion,True,13,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Liberty Square,356,The Hall of Presidents,False,0,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,"Main Street, U.S.A.",1188,Main Street Vehicles,False,0,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,"Main Street, U.S.A.",146,Meet Mickey at Town Square Theater,False,0,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,"Main Street, U.S.A.",15395,Meet Santa Jack and Sally at Mickey’s Very Merry Christmas Party,True,20,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,"Main Street, U.S.A.",1189,"Walt Disney World Railroad - Main Street, U.S.A.",False,0,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Tomorrowland,248,Astro Orbiter,True,5,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Tomorrowland,131,Buzz Lightyear’s Space Ranger Spin,True,20,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Tomorrowland,125,"Monsters, Inc. Laugh Floor",True,10,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Tomorrowland,138,Space Mountain,True,25,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Tomorrowland,143,Tomorrowland Speedway,True,5,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Tomorrowland,1190,Tomorrowland Transit Authority PeopleMover,True,10,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Tomorrowland,11527,TRON Lightcycle / Run,True,25,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,Tomorrowland,457,Walt Disney's Carousel of Progress,False,0,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,,2602,Character Greetings at Mickey's Very Merry Christmas Party,False,0,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,6,Magic Kingdom,,17950,Jingle Cruise,True,15,2026-12-14T04:00:18.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Animation Courtyard,16641,Disney Jr. Mickey Mouse Clubhouse Live!,True,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Animation Courtyard,12430,Meet Ariel at Walt Disney Presents,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Animation Courtyard,14859,The Little Mermaid – A Musical Adventure,True,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Animation Courtyard,5145,Walt Disney Presents,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Commissary Lane,6704,Meet Disney Stars at Red Carpet Dreams,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Echo Lake,1174,For the First Time in Forever: A Frozen Sing-Along Celebration,True,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Echo Lake,6702,Indiana Jones™ Epic Stunt Spectacular!,True,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Echo Lake,6703,Meet Olaf at Celebrity Spotlight,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Echo Lake,120,Star Tours – The Adventures Continue,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Echo Lake,7333,Vacation Fun - An Original Animated Short with Mickey & Minnie,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Hollywood Boulevard,6361,Mickey & Minnie's Runaway Railway,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Pixar Plaza,12425,Meet Edna Mode at the Edna Mode Experience,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Pixar Plaza,117,Toy Story Mania!,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Star Wars: Galaxy's Edge,6368,Millennium Falcon: Smugglers Run,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Star Wars: Galaxy's Edge,10902,Millennium Falcon: Smugglers Run Single Rider,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Star Wars: Galaxy's Edge,6369,Star Wars: Rise of the Resistance,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Star Wars: Galaxy's Edge,14531,Star Wars: Rise of the Resistance Single Rider,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Sunset Boulevard,1176,Beauty and the Beast – Live on Stage,True,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Sunset Boulevard,16343,Rock 'n' Roller Coaster Starring Aerosmith Single Rider,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Sunset Boulevard,16342,Rock ’n’ Roller Coaster Starring The Muppets,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Sunset Boulevard,123,The Twilight Zone™ Tower of Terror,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Toy Story Land,5477,Alien Swirling Saucers,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,Toy Story Land,5476,Slinky Dog Dash,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,,15402,Meet Stitch at Celebrity Spotlight at Disney Jollywood Nights,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,,17951,Meet the Toys in Toy Story Land,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,,17945,Olaf Draws!,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,7,Hollywood Studios,,17944,Once Upon a Studio Theater,False,0,2026-12-14T04:00:23.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,Africa,657,Festival of the Lion King,True,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,Africa,651,Gorilla Falls Exploration Trail,False,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,Africa,113,Kilimanjaro Safaris,False,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,Africa,655,Wildlife Express Train,False,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,Asia,110,Expedition Everest - Legend of the Forbidden Mountain,False,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,Asia,14533,Expedition Everest - Legend of the Forbidden Mountain Single Rider,False,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,Asia,10921,Feathered Friends in Flight!,True,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,Asia,112,Kali River Rapids,False,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,Conservation Station,13806,Animal Care at Conservation Station,False,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,Conservation Station,17661,Bluey's Wild World at Conservation Station,False,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,Conservation Station,17808,Jumping Junction,False,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,Dinoland U.S.A,10920,Finding Nemo: The Big Blue... and Beyond!,True,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,Discovery Island,13811,Discovery Island Trails,False,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,Discovery Island,116,Meet Favorite Disney Pals at Adventurers Outpost,False,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,Discovery Island,12451,Meet Moana at Character Landing,False,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,Discovery Island,13751,Tree of Life,False,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,Discovery Island,14943,Zootopia: Better Zoogether!,False,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,Pandora - The World of Avatar,4439,Avatar Flight of Passage,False,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,Pandora - The World of Avatar,4438,Na'vi River Journey,False,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,The Oasis,13812,The Oasis Exhibits,False,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,8,Animal Kingdom,The Oasis,13808,Wilderness Explorers,False,0,2026-12-14T04:00:29.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Adventureland,12428,Adventureland Treehouse inspired by Walt Disney’s Swiss Family Robinson,True,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Adventureland,326,Indiana Jones™ Adventure,True,50,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Adventureland,296,Jungle Cruise,True,10,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Adventureland,288,Walt Disney's Enchanted Tiki Room,True,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Bayou Country,304,Davy Crockett's Explorer Canoes,False,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Bayou Country,306,The Many Adventures of Winnie the Pooh,True,15,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Bayou Country,14168,Tiana's Bayou Adventure,True,5,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Bayou Country,14326,Tiana's Bayou Adventure Single Rider,True,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Fantasyland,5517,"""it's a small world"" Holiday",False,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Fantasyland,285,Alice in Wonderland,False,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Fantasyland,303,Casey Jr. Circus Train,True,10,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Fantasyland,275,Dumbo the Flying Elephant,True,25,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Fantasyland,277,King Arthur Carrousel,True,10,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Fantasyland,278,Mad Tea Party,True,10,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Fantasyland,279,Matterhorn Bobsleds,True,40,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Fantasyland,6711,Meet Disney Princesses at Royal Hall,False,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Fantasyland,280,Mr. Toad's Wild Ride,False,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Fantasyland,281,Peter Pan's Flight,False,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Fantasyland,282,Pinocchio's Daring Journey,True,15,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Fantasyland,687,Sleeping Beauty Castle Walkthrough,False,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Fantasyland,283,Snow White's Enchanted Wish,True,20,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Fantasyland,305,Storybook Land Canal Boats,True,20,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Frontierland,323,Big Thunder Mountain Railroad,False,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Frontierland,679,Frontierland Shootin' Exposition,True,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Frontierland,456,Mark Twain Riverboat,False,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Frontierland,331,Pirate's Lair on Tom Sawyer Island,False,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Frontierland,328,Sailing Ship Columbia,False,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Main Street U.S.A,674,Disneyland Railroad,True,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Main Street U.S.A,690,Great Moments with Mr. Lincoln,False,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Main Street U.S.A,686,Main Street Cinema,True,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Main Street U.S.A,691,Main Street Vehicles,False,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Main Street U.S.A,14915,Opera House - Walt Disney - A Magical Life,True,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Main Street U.S.A,695,The Disney Gallery,False,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Main Street U.S.A,14923,Walt Disney - A Magical Life,True,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Mickey's Toontown,324,Chip 'n' Dale's GADGETcoaster,True,10,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Mickey's Toontown,13814,Donald's Duck Pond,False,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Mickey's Toontown,11980,Goofy's How-to-Play Yard,True,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Mickey's Toontown,11526,Mickey & Minnie's Runaway Railway,False,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Mickey's Toontown,709,Mickey's House and Meet Mickey Mouse,False,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Mickey's Toontown,684,Minnie's House,False,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Mickey's Toontown,332,Roger Rabbit's Car Toon Spin,True,30,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,New Orleans Square,325,Haunted Mansion Holiday,True,45,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,New Orleans Square,289,Pirates of the Caribbean,False,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Star Wars: Galaxy's Edge,6339,Millennium Falcon: Smugglers Run,True,5,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Star Wars: Galaxy's Edge,10903,Millennium Falcon: Smugglers Run Single Rider,True,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Star Wars: Galaxy's Edge,6340,Star Wars: Rise of the Resistance,True,60,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Tomorrowland,287,Astro Orbitor,True,25,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Tomorrowland,317,Autopia,True,5,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Tomorrowland,273,Buzz Lightyear Astro Blasters,True,20,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Tomorrowland,274,Disneyland Monorail,True,5,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Tomorrowland,276,Finding Nemo Submarine Voyage,True,15,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Tomorrowland,16627,Pixar Short Film Spotlight,False,0,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Tomorrowland,284,Space Mountain,True,60,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,Tomorrowland,286,Star Tours - The Adventures Continue,True,10,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,,692,Disneyland Railroad - Mickey's Toontown,True,30,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,,675,Disneyland Railroad - New Orleans Square,True,15,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,,676,Disneyland Railroad - Tomorrowland,True,15,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,16,Disneyland,,17954,"Disneyland Railroad Main Street, U.S.A. Station",True,25,2026-12-14T04:00:32.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Avengers Campus,329,Guardians of the Galaxy - Mission: BREAKOUT!,True,45,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Avengers Campus,8843,WEB SLINGERS: A Spider-Man Adventure,True,35,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Avengers Campus,10907,WEB SLINGERS: A Spider-Man Adventure Single Rider,True,0,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Cars Land,295,Radiator Springs Racers,True,50,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Cars Land,10904,Radiator Springs Racers Single Rider,True,0,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Grizzly Peak,302,Grizzly River Run,True,5,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Grizzly Peak,293,Redwood Creek Challenge Trail,False,0,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Grizzly Peak,17129,Soarin’ Across America,True,35,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Hollywood Land,321,Animation Academy,True,0,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Hollywood Land,6440,Mickey's PhilharMagic,True,10,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Hollywood Land,291,"Monsters, Inc. Mike & Sulley to the Rescue!",True,30,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Hollywood Land,868,Sorcerer's Workshop,True,0,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Hollywood Land,294,Turtle Talk with Crush,True,0,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Pacific Wharf,869,The Bakery Tour,False,0,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Paradise Gardens Park,298,Golden Zephyr,True,10,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Paradise Gardens Park,319,Goofy's Sky School,False,0,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Paradise Gardens Park,301,Silly Symphony Swings,True,10,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Paradise Gardens Park,10905,Silly Symphony Swings Single Rider,True,0,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Paradise Gardens Park,316,The Little Mermaid - Ariel's Undersea Adventure,True,5,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Paradise Gardens Park,7298,World of Color - Season of Light,True,0,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Pixar Pier,866,Games of Pixar Pier,True,0,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Pixar Pier,322,Incredicoaster,True,60,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Pixar Pier,10906,Incredicoaster Single Rider,True,0,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Pixar Pier,6643,Inside Out Emotional Whirlwind,True,15,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Pixar Pier,310,Jessie's Critter Carousel,True,5,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Pixar Pier,300,Jumpin' Jellyfish,True,10,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Pixar Pier,311,Pixar Pal-A-Round - Swinging,False,0,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Pixar Pier,5557,Pixar Pal-A-Round – Non-Swinging,False,0,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Pixar Pier,313,Toy Story Midway Mania!,True,35,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Christmas,5274,Luigi's Joy to the Whirl,True,25,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,17,Disney California Adventure,Christmas,5275,Mater's Jingle Jamboree,True,10,2026-12-14T04:00:37.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,Jurassic Park,5994,Jurassic Park River Adventure,False,0,2026-12-14T04:01:28.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,Jurassic Park,8721,Jurassic World VelociCoaster,False,0,2026-12-14T04:01:28.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,Jurassic Park,5999,Pteranodon Flyers,False,0,2026-12-14T04:01:28.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,Jurassic Park,6017,Skull Island: Reign of Kong,False,0,2026-12-14T04:01:28.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,Marvel Super Hero Island,5988,Doctor Doom's Fearfall®,False,0,2026-12-14T04:01:28.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,Marvel Super Hero Island,16645,Doctor Doom's Fearfall® Single Rider,True,0,2026-12-13T00:31:31.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,Marvel Super Hero Island,6003,Storm Force Accelatron®,False,0,2026-12-14T04:01:28.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,Marvel Super Hero Island,5985,The Amazing Adventures of Spider-Man®,False,0,2026-12-14T04:01:28.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,Marvel Super Hero Island,6004,The Incredible Hulk Coaster®,False,0,2026-12-14T04:01:28.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,Marvel Super Hero Island,15384,The Incredible Hulk Coaster® Single Rider,True,0,2026-12-13T23:56:29.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,Seuss Landing,5986,Caro-Seuss-el™,False,0,2026-12-14T04:01:28.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,Seuss Landing,5997,"One Fish, Two Fish, Red Fish, Blue Fish™",False,0,2026-12-14T04:01:28.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,Seuss Landing,5987,The Cat in The Hat™,False,0,2026-12-14T04:01:28.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,Seuss Landing,6001,The High in the Sky Seuss Trolley Train Ride!™,False,0,2026-12-14T04:01:28.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,The Wizarding World of Harry Potter - Hogsmeade,5991,Flight of the Hippogriff™,False,0,2026-12-14T04:01:28.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,The Wizarding World of Harry Potter - Hogsmeade,6682,Hagrid's Magical Creatures Motorbike Adventure™,False,0,2026-12-14T04:01:28.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,The Wizarding World of Harry Potter - Hogsmeade,16652,Hagrid's Magical Creatures Motorbike Adventure™ Single Rider,True,0,2026-12-09T23:56:17.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,The Wizarding World of Harry Potter - Hogsmeade,5992,Harry Potter and the Forbidden Journey™,True,0,2026-12-14T04:01:28.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,The Wizarding World of Harry Potter - Hogsmeade,13113,Harry Potter and the Forbidden Journey™ Single Rider,True,0,2026-12-14T04:01:28.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,The Wizarding World of Harry Potter - Hogsmeade,6015,Hogwarts Express™ - Hogsmeade™ Station,False,0,2026-12-14T04:01:28.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,The Wizarding World of Harry Potter - Hogsmeade,13098,Ollivanders™ Experience in Hogsmeade™,True,10,2026-12-13T23:41:29.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,Toon Lagoon,5989,Dudley Do-Right's Ripsaw Falls®,False,0,2026-12-14T04:01:28.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,Toon Lagoon,5998,Popeye & Bluto's Bilge-Rat Barges®,False,0,2026-12-14T04:01:28.000Z
+2026-12-14T04:05:24Z,64,Islands of Adventure,,17607,The Amazing Adventures of Spider-Man® Single Rider,True,0,2026-12-13T06:16:26.000Z
+2026-12-14T04:05:24Z,65,Universal Studios Florida,DreamWorks Land,13605,Trolls Trollercoaster,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,65,Universal Studios Florida,Hollywood,5990,E.T. Adventure,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,65,Universal Studios Florida,Illumination's Minion Land,5984,Despicable Me Minion Mayhem™,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,65,Universal Studios Florida,Illumination's Minion Land,12107,Illumination's Villain-Con Minion Blast,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,65,Universal Studios Florida,New York,6018,Race Through New York Starring Jimmy Fallon,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,65,Universal Studios Florida,New York,6000,Revenge of the Mummy,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,65,Universal Studios Florida,New York,13110,Revenge of the Mummy™ Single Rider,True,0,2026-12-14T00:01:57.000Z
+2026-12-14T04:05:24Z,65,Universal Studios Florida,Production Central,6006,TRANSFORMERS™: The Ride-3D,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,65,Universal Studios Florida,The Wizarding World of Harry Potter - Diagon Alley,6014,Harry Potter and the Escape from Gringotts™,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,65,Universal Studios Florida,The Wizarding World of Harry Potter - Diagon Alley,15416,Harry Potter and the Escape from Gringotts™ Single Rider,True,0,2026-12-09T23:56:17.000Z
+2026-12-14T04:05:24Z,65,Universal Studios Florida,The Wizarding World of Harry Potter - Diagon Alley,6016,Hogwarts Express™ - King's Cross Station,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,65,Universal Studios Florida,The Wizarding World of Harry Potter - Diagon Alley,13849,Hogwarts™ Express - First Train,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,65,Universal Studios Florida,The Wizarding World of Harry Potter - Diagon Alley,13850,Hogwarts™ Express - Last Train,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,65,Universal Studios Florida,The Wizarding World of Harry Potter - Diagon Alley,13100,Ollivanders™ Experience in Diagon Alley™,True,5,2026-12-14T00:01:57.000Z
+2026-12-14T04:05:24Z,65,Universal Studios Florida,World Expo,5995,Kang & Kodos' Twirl 'n' Hurl,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,65,Universal Studios Florida,World Expo,5996,MEN IN BLACK™ Alien Attack!,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,65,Universal Studios Florida,World Expo,14517,MEN IN BLACK™ Alien Attack!™ Single Rider,True,0,2026-12-13T20:27:14.000Z
+2026-12-14T04:05:24Z,65,Universal Studios Florida,World Expo,6005,The Simpsons Ride™,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,334,Epic Universe,Celestial Park,14688,Constellation Carousel,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,334,Epic Universe,Celestial Park,14690,Stardust Racers,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,334,Epic Universe,Dark Universe,14692,Curse of the Werewolf,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,334,Epic Universe,Dark Universe,14698,Curse of the Werewolf Single Rider,True,0,2026-12-14T00:46:41.000Z
+2026-12-14T04:05:24Z,334,Epic Universe,Dark Universe,14694,Monsters Unchained: The Frankenstein Experiment,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,334,Epic Universe,How to Train Your Dragon — Isle of Berk,14693,Dragon Racer's Rally,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,334,Epic Universe,How to Train Your Dragon — Isle of Berk,14691,Fyre Drill,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,334,Epic Universe,How to Train Your Dragon — Isle of Berk,14695,Hiccup's Wing Gliders,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,334,Epic Universe,How to Train Your Dragon — Isle of Berk,14685,Meet Toothless and Friends,True,40,2026-12-14T01:06:30.000Z
+2026-12-14T04:05:24Z,334,Epic Universe,SUPER NINTENDO WORLD,14682,Bowser Jr. Challenge,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,334,Epic Universe,SUPER NINTENDO WORLD,14683,Mario Kart™: Bowser's Challenge,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,334,Epic Universe,SUPER NINTENDO WORLD,14684,Mario Kart™: Bowser's Challenge Single Rider,True,0,2026-12-13T23:36:39.000Z
+2026-12-14T04:05:24Z,334,Epic Universe,SUPER NINTENDO WORLD,14686,Mine-Cart Madness™,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,334,Epic Universe,SUPER NINTENDO WORLD,14697,Mine-Cart Madness™ Single Rider,True,0,2026-12-14T00:41:32.000Z
+2026-12-14T04:05:24Z,334,Epic Universe,SUPER NINTENDO WORLD,14689,Yoshi's Adventure™,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,334,Epic Universe,The Wizarding World of Harry Potter — Ministry of Magic,14687,Harry Potter and the Battle at the Ministry™,False,0,2026-12-14T04:01:35.000Z
+2026-12-14T04:05:24Z,334,Epic Universe,The Wizarding World of Harry Potter — Ministry of Magic,14696,Harry Potter and the Battle at the Ministry™ Single Rider,True,0,2026-12-14T00:31:45.000Z
+2026-12-14T04:05:24Z,66,Universal Studios Hollywood,Jurassic World,6049,Jurassic World - The Ride,True,5,2026-12-14T04:01:43.000Z
+2026-12-14T04:05:24Z,66,Universal Studios Hollywood,Lower Lot,6050,Revenge of the Mummy – The Ride,True,25,2026-12-14T04:01:43.000Z
+2026-12-14T04:05:24Z,66,Universal Studios Hollywood,Minion Land,6045,Despicable Me Minion Mayhem,True,20,2026-12-14T04:01:43.000Z
+2026-12-14T04:05:24Z,66,Universal Studios Hollywood,Minion Land,14926,Silly Swirly,True,10,2026-12-14T04:01:43.000Z
+2026-12-14T04:05:24Z,66,Universal Studios Hollywood,Minion Land,7332,The Secret Life of Pets: Off the Leash,True,30,2026-12-14T04:01:43.000Z
+2026-12-14T04:05:24Z,66,Universal Studios Hollywood,Production Plaza,6057,Kung Fu Panda Adventure,True,10,2026-12-14T04:01:43.000Z
+2026-12-14T04:05:24Z,66,Universal Studios Hollywood,"Springfield, U.S.A.",6053,The Simpsons Ride™,True,30,2026-12-14T04:01:43.000Z
+2026-12-14T04:05:24Z,66,Universal Studios Hollywood,SUPER NINTENDO WORLD,17527,Bowser Jr. Challenge,True,5,2026-12-14T04:01:43.000Z
+2026-12-14T04:05:24Z,66,Universal Studios Hollywood,SUPER NINTENDO WORLD,11513,Mario Kart™: Bowser’s Challenge,False,0,2026-12-14T04:01:43.000Z
+2026-12-14T04:05:24Z,66,Universal Studios Hollywood,The Wizarding World of Harry Potter,6047,Flight of the Hippogriff™,True,15,2026-12-14T04:01:43.000Z
+2026-12-14T04:05:24Z,66,Universal Studios Hollywood,The Wizarding World of Harry Potter,6048,Harry Potter and the Forbidden Journey™,True,5,2026-12-14T04:01:43.000Z
+2026-12-14T04:05:24Z,66,Universal Studios Hollywood,The Wizarding World of Harry Potter,6056,Ollivanders™,True,10,2026-12-14T04:01:43.000Z
+2026-12-14T04:05:24Z,66,Universal Studios Hollywood,TRANSFORMERS Metrobase,6055,TRANSFORMERS™: The Ride-3D,True,5,2026-12-14T04:01:43.000Z
+2026-12-14T04:05:24Z,66,Universal Studios Hollywood,Upper Lot,16543,Fast & Furious: Hollywood Drift,False,0,2026-12-14T04:01:43.000Z
+2026-12-14T04:05:24Z,66,Universal Studios Hollywood,Upper Lot,6051,Studio Tour,False,0,2026-12-14T04:01:43.000Z
